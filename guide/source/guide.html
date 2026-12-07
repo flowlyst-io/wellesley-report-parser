@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- Source of ../wellesley-report-parser-guide.pdf. Rebuild after editing: google-chrome --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=../wellesley-report-parser-guide.pdf "file://$PWD/guide.html" (run from guide/source). Screenshots use made-up data only. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wellesley report parser: how to use it</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+<style>
+  @page { size: letter; margin: 0.7in 0.75in 0.75in; }
+  * { box-sizing: border-box; }
+  body { font-family: Nunito, system-ui, sans-serif; color: #404041; font-size: 11pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 26pt; font-weight: 800; line-height: 1.15; margin: 18pt 0 6pt; letter-spacing: -0.01em; }
+  h2 { font-size: 15pt; font-weight: 800; margin: 20pt 0 6pt; break-after: avoid; }
+  h3 { font-size: 12pt; font-weight: 700; margin: 12pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 8pt; }
+  .lead { font-size: 12.5pt; color: #6f6f70; }
+  .logo { height: 26px; }
+  .step { display: flex; gap: 12pt; align-items: baseline; }
+  .num { flex: none; width: 22pt; height: 22pt; border-radius: 6pt; background: #e6f6ef; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 11pt; }
+  figure { margin: 8pt 0 14pt; break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid #d9d9d9; border-radius: 8pt; display: block; }
+  figure.small img { width: 66%; margin: 0 auto; }
+  figure.tall img { width: 58%; margin: 0 auto; }
+  figcaption { font-size: 9.5pt; color: #767677; margin-top: 4pt; text-align: center; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  .box { border: 1px solid #d9d9d9; border-radius: 8pt; padding: 10pt 14pt; margin: 10pt 0; break-inside: avoid; }
+  .tip { background: #e6f6ef; border-color: #b9e6d2; }
+  .warn { background: #fbeceb; border-color: #e5b4b0; }
+  table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 10.5pt; break-inside: avoid; }
+  th, td { text-align: left; padding: 4pt 8pt; border-bottom: 1px solid #ececec; vertical-align: top; }
+  th { color: #6f6f70; font-weight: 700; border-bottom-color: #d9d9d9; }
+  .page-break { break-before: page; }
+  b { font-weight: 700; }
+</style>
+</head>
+<body>
+
+<img class="logo" src="flowlyst-logo.svg" alt="flowlyst">
+<h1>Wellesley report parser</h1>
+<p class="lead">How to turn your three Munis reports into the files Budget Tracker imports.</p>
+
+<h2>What it does</h2>
+<p>You give it three reports from Munis. It gives you three files to import into Budget Tracker:</p>
+<table>
+  <tr><th>File</th><th>What is in it</th></tr>
+  <tr><td><b>Budget data</b></td><td>Last year and this year: budget and actual for each account.</td></tr>
+  <tr><td><b>Budget tracker</b></td><td>This year: budget, actual and encumbrance for each account.</td></tr>
+  <tr><td><b>Purchase orders</b></td><td>The open purchase-order lines, with two rows when a line is partly paid.</td></tr>
+</table>
+<div class="box tip">
+  <b>Your reports stay on your computer.</b> Everything happens inside your web browser. Nothing is uploaded or stored anywhere.
+</div>
+
+<h2>Before you start</h2>
+<p>Save these three reports from Munis as Excel files (<b>.xlsx</b>):</p>
+<ol>
+  <li><b>YTD Budget Report</b></li>
+  <li><b>Account Inquiry</b></li>
+  <li><b>Open Purchase Orders by Account</b></li>
+</ol>
+<p>Run all three on the same day, so the numbers line up. You don't need to rename or edit the files.</p>
+
+<h2>Step by step</h2>
+
+<h3 class="step"><span class="num">1</span>Open the website</h3>
+<p>Go to the address flowlyst gave you. Use Chrome or Edge.</p>
+
+<h3 class="step"><span class="num">2</span>Drop in all three reports</h3>
+<p>Drag the three files onto the box that says <b>Drop all three reports here</b>, or click <b>Choose files</b> and pick them. You can add them all at once or one at a time, in any order.</p>
+<p>The website works out which report is which. Each one gets a green tick and its number of rows.</p>
+<figure class="small"><img src="03-three-found-1280.png" alt="The upload screen with all three reports found"><figcaption>All three reports found. "Make the files" is ready.</figcaption></figure>
+
+<h3>If a file isn't right</h3>
+<ul>
+  <li><b>"Can't read …"</b>: the file isn't an Excel (.xlsx) file. Click <b>Remove</b> and add the right one.</li>
+  <li><b>"We can't tell which report … is"</b>: pick the report from the list, or click <b>Remove</b> if it's the wrong file.</li>
+  <li><b>"Two files look like this report"</b>: you added the same report twice. Remove one.</li>
+  <li><b>"Still needed"</b>: one of the three reports is missing. Add it.</li>
+</ul>
+<figure class="small"><img src="22-found-and-errors-1440.png" alt="The upload screen with an unreadable file and a file it can't place"><figcaption>A file that isn't Excel, and a file the website can't place.</figcaption></figure>
+
+<h3 class="step"><span class="num">3</span>Click "Make the files"</h3>
+<p>The button turns green once all three reports are in. The Account Inquiry is large, so reading it can take a few seconds. The page may pause for a moment while it works.</p>
+
+<h3 class="step"><span class="num">4</span>Look over the checks</h3>
+<p>The <b>Checks</b> box is a quick sense check before you import:</p>
+<ul>
+  <li><b>Totals per fund</b>: budget, actual and encumbrance for each fund, plus a line for all funds. Compare them with what you'd expect from Munis.</li>
+  <li><b>No duplicate account codes</b>: every account appears only once, which Budget Tracker needs.</li>
+  <li><b>Purchase-order lines left out</b>: the Open Purchase Orders report includes town lines. Those are left out because they aren't school accounts. This is normal.</li>
+  <li><b>Capital-project accounts</b>: for these accounts the YTD report shows totals since the project began, so this year's numbers come from the Account Inquiry instead. This is normal.</li>
+</ul>
+<figure class="tall"><img src="07-results-1280.png" alt="The results screen with the checks and the three files"><figcaption>The results screen. The figures shown here are made-up examples.</figcaption></figure>
+
+<h3 class="step"><span class="num">5</span>Download the files</h3>
+<ul>
+  <li><b>Download all (.zip)</b> saves all three files in one zip file. Or use <b>Download .csv</b> next to each file.</li>
+  <li>Leave <b>Include a header row</b> ticked. Budget Tracker uses the header row to match the columns.</li>
+  <li><b>Preview</b> shows the first rows of a file, if you want a quick look.</li>
+</ul>
+
+<h3 class="step"><span class="num">6</span>Import into Budget Tracker</h3>
+<p>Import the three files into Budget Tracker as flowlyst showed you. If Budget Tracker finds a code it doesn't know yet, it asks you for a description. Type the name you use for it in Munis.</p>
+<p>To do another set of reports, click <b>Start again</b>.</p>
+
+<div class="page-break"></div>
+<h2>When it stops</h2>
+<p>Sometimes the reports have a problem that would make Budget Tracker reject the files. When that happens, the website makes <b>no files</b>. It shows a red box that says what is wrong and lists the details.</p>
+<figure class="tall"><img src="10-stop-dup-1280.png" alt="The stop screen for a duplicate account code"><figcaption>Example: an account code appears twice.</figcaption></figure>
+<p><b>What to do:</b> click <b>Copy the list</b>, paste it into an email to flowlyst, and we'll sort it out with you.</p>
+<p>It stops when:</p>
+<table>
+  <tr><th>The message says</th><th>What it usually means</th></tr>
+  <tr><td>An account code appears twice</td><td>Budget Tracker needs each account once.</td></tr>
+  <tr><td>A report is missing columns</td><td>The report was saved from a different Munis layout, or the wrong report was picked.</td></tr>
+  <tr><td>Orgs have different account segments</td><td>The Account Inquiry gives one org two different sets of codes.</td></tr>
+  <tr><td>An account appears twice in the Account Inquiry</td><td>The same org, object and project shows up on two lines.</td></tr>
+  <tr><td>A school purchase order has an org the Account Inquiry doesn't have</td><td>A new school org. flowlyst needs to know about it.</td></tr>
+  <tr><td>A date or an amount can't be read</td><td>A cell in a report isn't a date or a number.</td></tr>
+</table>
+<div class="box">
+  <b>Questions?</b> Contact flowlyst. If something looks wrong, send us the screen or the copied list.
+</div>
+
+</body>
+</html>
