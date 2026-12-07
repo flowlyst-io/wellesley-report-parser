@@ -15,7 +15,7 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Wellesley Report Parser — flowlyst",
   description:
-    "Turn a WSPS Detailed Expenditure Report export into the four files Budget Tracker needs. Runs entirely in your browser.",
+    "Turn your three Munis reports into the three files Budget Tracker imports: budget data, budget tracker and purchase orders. Runs entirely in your browser.",
   icons: { icon: "/flowlyst-icon.svg" },
 };
 
