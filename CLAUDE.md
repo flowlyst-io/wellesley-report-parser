@@ -126,19 +126,19 @@ A small website that turns the three Munis reports Wellesley Public Schools send
 
 **The conversion rules already exist and are the reference.** flowlyst converts these reports today with a Python script, `transform.py`, kept on flowlyst's shared drive (rclone remote `clients:`, folder `Wellesley Public Schools/4 Conversion/`). Its docstring says where every number comes from. This app does what that script does; on the same reports, its files match the script's cell for cell. Where they differ, the script is right until Tural says otherwise.
 
-**Everything runs in the browser:** no backend, no database, no auth, nothing sent to a server, like the WSPS parser.
+**Everything runs in the browser:** no backend, no database, no auth, nothing sent to a server, like the WSPS parser. Adding a backend, an API route, a database, or anything that sends a file to a server is a product decision and a technology gate at once: his word first.
 
 Public repo in the `flowlyst-io` GitHub org, so that Vercel's free plan will deploy it (it will not deploy a private repo owned by an organisation); Tural agreed to public *"for now"* (2026-12-07). **Nothing that identifies a person, and no customer data, goes in this repo.**
 
 ### Test command
 
-`npm run lint && npm run build`. No test framework is chosen yet; choosing one is a technology gate.
+`npm run lint && npm run build`. No test framework is chosen yet; choosing one is a technology gate. Lint and build check no output value: the cell-for-cell comparison with `transform.py` is a manual step the auditor runs for any change to the conversion.
 
 ### How to run and try it
 
 - **What it is, and how it is generally run:** a client-side Next.js web app, started locally from its dev script.
 - **How it is looked at:** a screen, driven by a browser tool from outside the repo.
-- **What it is tried on:** a mock export made in a scratch folder outside the clone, in the shape the code reads. The cell-for-cell comparison with `transform.py` runs on real reports from the shared drive's `1 From district/` folder, in a scratch folder outside the clone; only counts and totals from it go into evidence.
+- **What it is tried on:** a mock export made in a scratch folder outside the clone, in the shape the code reads. The cell-for-cell comparison with `transform.py` runs on real reports from the shared drive's `1 From district/` folder, in a scratch folder outside the clone. Real-report figures never leave that folder: evidence records only row counts, matched and mismatched cell counts, and pass or fail, never an amount, code or name.
 - **Never touch:** never commit a CSV or an Excel file; no customer data or person's name in the repo, a fixture, evidence or a screenshot; Vercel and every deploy are Tural's, agents never deploy; never write to the shared drive.
 
 *General, not exact: the agent works out commands, inputs and data from the project as it is now and the work at hand. The limits here are hard.*
@@ -154,4 +154,4 @@ Next.js, client-side, with SheetJS to read the Excel reports, like the WSPS pars
 ### Project-only rules
 
 - **Plain language everywhere:** short sentences, everyday words, the point first.
-- **Fiscal year.** The fiscal-year labels in the files (FY26, FY27) are fixed in the code for now; they move at the July rollover, when Tural asks (2026-12-07).
+- **Fiscal year.** The fiscal-year labels in the files (FY26, FY27) can be fixed in the code; they move at the July rollover, and flowlyst holds a reminder for it (Tural, 2026-12-07: "the fiscal year will roll over" and "We should send a reminder somewhere").

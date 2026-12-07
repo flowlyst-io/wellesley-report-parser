@@ -14,6 +14,7 @@ jobs:
       - name: No app yet
         if: hashFiles('package.json') == ''
         run: echo "No package.json yet; nothing to check."
+      # the app's first PR adds .nvmrc and package-lock.json beside package.json
       - uses: actions/setup-node@v4
         if: hashFiles('package.json') != ''
         with:
