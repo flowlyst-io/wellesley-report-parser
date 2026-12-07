@@ -25,4 +25,8 @@ jobs:
       - if: hashFiles('package.json') != ''
         run: npm run lint
       - if: hashFiles('package.json') != ''
+        run: npm test
+      - if: hashFiles('package.json') != ''
         run: npm run build
+      - if: hashFiles('package.json') != ''
+        run: node scripts/convert.ts || test $? -eq 2
