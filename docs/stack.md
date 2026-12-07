@@ -12,5 +12,19 @@ What is in use in this repo, and why each piece is here. This is the record the 
 
 ## Decided in-project
 
-| What | Why it's here | Decision record |
+| What | Version | Why it's here |
 |---|---|---|
+| `next` | 16.3.4 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `react` | 19.2.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `react-dom` | 19.2.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `xlsx` | 0.20.3 (SheetJS CDN tarball) | Reads the Excel reports in the browser. As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `jszip` | 3.10.2 | Zips the three files for one download. [ADR 0001](./adr/0001-jszip-and-vitest.md). |
+| `vitest` | 4.1.12 | Tests for the conversion. [ADR 0001](./adr/0001-jszip-and-vitest.md). |
+| `tailwindcss` | 4.3.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `@tailwindcss/postcss` | 4.3.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `eslint` | 9.39.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `eslint-config-next` | 16.0.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `typescript` | 5.9.3 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `@types/node` | 20.19.43 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `@types/react` | 19.3.3 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `@types/react-dom` | 19.3.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |

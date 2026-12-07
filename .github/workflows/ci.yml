@@ -25,4 +25,6 @@ jobs:
       - if: hashFiles('package.json') != ''
         run: npm run lint
       - if: hashFiles('package.json') != ''
+        run: npm test
+      - if: hashFiles('package.json') != ''
         run: npm run build

@@ -23,6 +23,7 @@ When **not** to write one:
 
 | # | Title | Status |
 |---|---|---|
+| 0001 | [ZIP Download And Vitest](./0001-jszip-and-vitest.md) | Accepted |
 
 ---
 
