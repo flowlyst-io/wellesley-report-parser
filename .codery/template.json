@@ -1,0 +1,10 @@
+{
+  "template": "product-owner",
+  "version": "0.5.0",
+  "params": {
+    "project_name": "wellesley-report-parser",
+    "test_command": "npm run lint && npm run build",
+    "has_screen": true,
+    "extra_deny": ""
+  }
+}

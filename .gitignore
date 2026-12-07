@@ -1,0 +1,22 @@
+# seeded by Codery from template product-owner @ 0.5.0; this file is the project's own from here on
+
+# gate telemetry (local, per-session decisions with session ids)
+.codery/telemetry/
+
+# run directories of the system's own runs
+.codery/run/
+
+# git worktrees
+.worktrees/
+
+# macos
+.DS_Store
+
+# customer data: reports and generated import files never go in this repo
+*.csv
+*.CSV
+*.xlsx
+*.XLSX
+*.xls
+*.XLS
+*.zip
