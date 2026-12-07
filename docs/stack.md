@@ -14,7 +14,7 @@ What is in use in this repo, and why each piece is here. This is the record the 
 
 | What | Version | Why it's here |
 |---|---|---|
-| `next` | 16.3.4 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `next` | 16.5.1 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `react` | 19.2.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `react-dom` | 19.2.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `xlsx` | 0.20.3 (SheetJS CDN tarball) | Reads the Excel reports in the browser. As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
@@ -23,7 +23,7 @@ What is in use in this repo, and why each piece is here. This is the record the 
 | `tailwindcss` | 4.3.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `@tailwindcss/postcss` | 4.3.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `eslint` | 9.39.5 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
-| `eslint-config-next` | 16.0.0 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
+| `eslint-config-next` | 16.5.1 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `typescript` | 5.9.3 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `@types/node` | 20.19.43 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
 | `@types/react` | 19.3.3 | As in the WSPS parser (Tural agreed the plan, 2026-12-07). |
