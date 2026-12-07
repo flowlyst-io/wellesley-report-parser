@@ -15,13 +15,10 @@
   p { margin: 0 0 8pt; }
   .lead { font-size: 12.5pt; color: #6f6f70; }
   .logo { height: 26px; }
-  .step { display: flex; gap: 12pt; align-items: baseline; }
+  .step { break-inside: avoid; break-after: avoid; display: flex; gap: 12pt; align-items: baseline; }
   .num { flex: none; width: 22pt; height: 22pt; border-radius: 6pt; background: #e6f6ef; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 11pt; }
   figure { margin: 8pt 0 14pt; break-inside: avoid; }
   figure img { width: 100%; border: 1px solid #d9d9d9; border-radius: 8pt; display: block; }
-  figure.small img { width: 46%; margin: 0 auto; }
-  figure.xs img { width: 40%; margin: 0 auto; }
-  figure.tall img { width: 50%; margin: 0 auto; }
   figcaption { font-size: 9.5pt; color: #767677; margin-top: 4pt; text-align: center; }
   ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
   li { margin-bottom: 3pt; }
@@ -31,7 +28,6 @@
   table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 10.5pt; break-inside: avoid; }
   th, td { text-align: left; padding: 4pt 8pt; border-bottom: 1px solid #ececec; vertical-align: top; }
   th { color: #6f6f70; font-weight: 700; border-bottom-color: #d9d9d9; }
-  .page-break { break-before: page; }
   b { font-weight: 700; }
 </style>
 </head>
@@ -71,7 +67,7 @@
 <p>Drag the three files onto the box that says <b>Drop all three reports here</b>, or click <b>Choose files</b> and pick them. You can add them all at once or one at a time, in any order.</p>
 <p>The website reads each report as soon as you drop it in. A <b>Reading…</b> note shows while it works. A large report, such as the Account Inquiry, can take several seconds.</p>
 <p>The website works out which report is which. Each one gets a green tick and its number of rows.</p>
-<figure class="small"><img src="03-three-found-1280.png" alt="The upload screen with all three reports found"><figcaption>All three reports found. "Make the files" is ready.</figcaption></figure>
+<figure><img src="03-three-found-crop.png" alt="The upload screen with all three reports found"><figcaption>All three reports found. "Make the files" is ready.</figcaption></figure>
 
 <h3>If a file isn't right</h3>
 <ul>
@@ -80,7 +76,7 @@
   <li><b>"Two files look like this report"</b>: you added the same report twice. Remove one.</li>
   <li><b>"Still needed"</b>: one of the three reports is missing. Add it.</li>
 </ul>
-<figure class="small"><img src="22-found-and-errors-1440.png" alt="The upload screen with an unreadable file and a file it can't place"><figcaption>A file that isn't Excel, and a file the website can't place.</figcaption></figure>
+<figure><img src="22-found-and-errors-crop.png" alt="The upload screen with an unreadable file and a file it can't place"><figcaption>A file that isn't Excel, and a file the website can't place.</figcaption></figure>
 
 <h3 class="step"><span class="num">3</span>Click "Make the files"</h3>
 <p>The button turns green once all three reports are in. Click it to make the files.</p>
@@ -93,7 +89,7 @@
   <li><b>Purchase-order lines left out</b>: the Open Purchase Orders report includes town lines. Those are left out because they aren't school accounts. This is normal.</li>
   <li><b>Capital-project accounts</b>: for these accounts the YTD report shows totals since the project began, so this year's numbers come from the Account Inquiry instead. This is normal.</li>
 </ul>
-<figure class="tall"><img src="07-results-1280.png" alt="The results screen with the checks and the three files"><figcaption>The results screen. The figures shown here are made-up examples.</figcaption></figure>
+<figure><img src="07-checks-crop.png" alt="The Checks box on the results screen"><figcaption>The Checks box. The figures shown here are made-up examples.</figcaption></figure>
 
 <h3 class="step"><span class="num">5</span>Download the files</h3>
 <ul>
@@ -101,6 +97,7 @@
   <li>Leave <b>Include a header row</b> ticked.</li>
   <li><b>Preview</b> shows the first rows of a file, if you want a quick look.</li>
 </ul>
+<figure><img src="07-files-crop.png" alt="The three files with their download buttons"><figcaption>The three files, ready to download.</figcaption></figure>
 
 <h3 class="step"><span class="num">6</span>Import into Budget Tracker</h3>
 <p>Import the three files into Budget Tracker as flowlyst showed you. If Budget Tracker finds a code it doesn't know yet, it asks you for a description. Type the name you use for it in Munis.</p>
@@ -108,7 +105,7 @@
 
 <h2>When it stops</h2>
 <p>Sometimes the reports have a problem that would make Budget Tracker reject the files. When that happens, the website makes <b>no files</b>. It shows a red box that says what is wrong and lists the details.</p>
-<figure class="xs"><img src="10-stop-dup-1280.png" alt="The stop screen for a duplicate account code"><figcaption>Example: an account code appears twice.</figcaption></figure>
+<figure><img src="10-stop-dup-crop.png" alt="The stop screen for a duplicate account code"><figcaption>Example: an account code appears twice.</figcaption></figure>
 <p><b>What to do:</b> click <b>Copy the list</b> and send it to flowlyst.</p>
 <p>It stops when:</p>
 <table>
