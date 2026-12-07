@@ -57,11 +57,11 @@ export default function StopView({ stop, onRestart }: Props) {
             </thead>
             <tbody>
               {text.rows.map((row, r) => (
-                <tr key={r}>
+                <tr key={r} className="last:[&>td]:border-b-0">
                   {row.map((value, c) => (
                     <td
                       key={c}
-                      className={`whitespace-pre-line break-words border-b border-line-soft px-4 py-2.5 last:border-b-0 ${text.monospace.includes(c) ? "font-mono" : ""} ${c === row.length - 1 && stop.kind === "duplicate-codes" ? "text-right" : ""}`}
+                      className={`whitespace-pre-line break-words border-b border-line-soft px-4 py-2.5 ${text.monospace.includes(c) ? "font-mono" : ""} ${c === row.length - 1 && stop.kind === "duplicate-codes" ? "text-right" : ""}`}
                     >
                       {value}
                     </td>
